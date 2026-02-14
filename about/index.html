@@ -1,134 +1,140 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>About Hugo XMin | My New Hugo Site</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Tegawend&eacute; F. Bissyand&eacute;</title>
+    <meta name="description" content="About Tegawend&eacute; F. Bissyand&eacute; — research, publications, service, and experience." />
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/fonts.css" />
-    
+    <script defer src="/js/site.js"></script>
   </head>
 
-  <body>
-    <nav>
-    <ul class="menu">
-      
-    </ul>
-    <hr/>
-    </nav>
+  <body class="page">
+    <div class="content">
+      <nav>
+        <ul class="menu">
+          <li><a href="/"><span aria-hidden="true">&larr;</span> home</a></li>
+          <li><a href="/thoughts/"><span aria-hidden="true">&rarr;</span> thoughts</a></li>
+        </ul>
+      </nav>
 
-<div class="article-meta">
-<h1><span class="title">About Hugo XMin</span></h1>
-<h2 class="author">Yihui Xie</h2>
+      <main>
+        <section class="panel">
+          <h1 style="margin-bottom: 6px;">About</h1>
+          <p class="lede">Chief Scientist (Professor category) with <a href="https://www.snt.uni.lu">SnT at University of Luxembourg</a>. <a href="https://erc.europa.eu/">ERC</a> Fellow and PI of NATURAL (Artificial Intelligence for Program Repair).</p>
+          <p class="muted">I work at the intersection of software debugging, software security, program repair, and data-driven methods (ML/NLP) for software engineering.</p>
+          <div class="links" aria-label="Quick navigation" style="margin-top: 14px;">
+            <a class="chip" href="#publications">Publications</a>
+            <a class="chip" href="#service">Service</a>
+            <a class="chip" href="/talks/">Talks</a>
+            <a class="chip" href="/awards/">Awards</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://trux-dtf.github.io">TruX DTF</a>
+          </div>
+        </section>
 
-</div>
+        <section class="panel" style="margin-top: 16px;" id="interests">
+          <h2 style="margin-top: 0;">Research Interests</h2>
+          <ul>
+            <li>Software debugging (especially bug localization and <strong>program repair</strong>)</li>
+            <li>Software security (especially <strong>malware detection</strong> and analysis)</li>
+            <li><strong>Code search</strong> (free-form and semantic code-to-code)</li>
+            <li><strong>Machine learning</strong> and <strong>natural language processing</strong> for software engineering</li>
+            <li>More broadly, software engineering and cyber-security</li>
+          </ul>
+          <p class="muted"><strong>Open positions:</strong> TruX is looking for motivated and excellent PhD candidates for applying to <a target="_blank" rel="noopener" href="http://www.fnr.lu">FNR</a> research grants. Please send me your resume and transcript if you are interested.</p>
+        </section>
 
-<main>
+        <section class="panel" style="margin-top: 16px;" id="publications">
+          <h2 style="margin-top: 0;">Selected Recent Publications</h2>
 
+          <p><strong>EMNLP'24</strong> &mdash; <a target="_blank" rel="noopener" href="https://openreview.net/forum?id=3Q1AcZNkI0">CodeAgent: Autonomous Communicative Agents for Code Review</a><br />
+            Xunzhu Tang, Kisub Kim, Yewei Song, Cedric Lothritz, Bei Li, Saad Ezzini, Haoye Tian, Jacques Klein, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>.
+            <br /><span class="muted"><em>Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing.</em></span>
+          </p>
 
-<p><strong>XMin</strong> is the first Hugo theme I have designed. The original reason that I wrote it was I needed a minimal example of Hugo themes when I was writing the  <a href="https://github.com/rstudio/blogdown"><strong>blogdown</strong></a> book. Basically I wanted a simple theme that supports a navigation menu, a home page, other single pages, lists of pages, blog posts, categories, tags, and RSS. That is all. Nothing fancy. In terms of CSS and JavaScript, I really want to keep them minimal. In fact, this theme does not contain any JavaScript code at all, although on this example website I did introduce some JavaScript code (still relatively simple anyway). The theme does not contain any images, either, and is pretty much a plain-text theme.</p>
+          <p><strong>ISSTA'24</strong> &mdash; <a target="_blank" rel="noopener" href="https://dl.acm.org/doi/pdf/10.1145/3650212.3680328">CREF: an LLM-based conversational software repair framework for programming tutors</a><br />
+            Boyang Yang, Haoye Tian, Weiguo Pian, Haoran Yu, Haitao Wang, Jacques Klein, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>, Shunfu Jin.
+            <br /><span class="muted"><em>Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis.</em></span>
+          </p>
 
-<p>The theme name &ldquo;XMin&rdquo; can be interpreted as &ldquo;<strong>X</strong>ie&rsquo;s <strong>Min</strong>imal theme&rdquo; (Xie is my last name) or &ldquo;e<strong>X</strong>tremely <strong>Min</strong>imal theme&rdquo;.</p>
+          <p><strong>EMSE</strong> &mdash; <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s10664-024-10489-x">App review driven collaborative bug finding</a><br />
+            Xunzhu Tang, Haoye Tian, Pingfan Kong, Saad Ezzini, Kui Liu, Xin Xia, Jacques Klein, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>.
+            <br /><span class="muted"><em>Springer Journal of Empirical Software Engineering.</em></span>
+          </p>
 
-<h1 id="config-toml">config.toml</h1>
+          <p><strong>TSE</strong> &mdash; <a target="_blank" rel="noopener" href="https://ieeexplore.ieee.org/iel7/32/4359463/10535138.pdf">Fusing Code Searchers</a><br />
+            Shangwen Wang, Mingyang Geng, Bo Lin, Zhensu Sun, Ming Wen, Yepang Liu, Li Li, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>, Xiaoguang Mao.
+            <br /><span class="muted"><em>To appear in IEEE Transactions on Software Engineering.</em></span>
+          </p>
 
-<p>For this example site, I defined permalinks for two sections, <code>post</code> and <code>note</code>, so that the links to pages under these directories will contain the date info, e.g., <code>https://xmin.yihui.name/post/2016/02/14/a-plain-markdown-post/</code>. This is optional, and it is up to your personal taste of URLs.</p>
+          <p><strong>ICSE'24</strong> &mdash; <a target="_blank" rel="noopener" href="https://dl.acm.org/doi/pdf/10.1145/3597503.3623310">Practical Program Repair via Preference-based Ensemble Strategy</a><br />
+            Wenkang Zhong, Chuanyi Li, Kui Liu, Tongtong Xu, Jidong Ge, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>, Bin Luo, Vincent Ng.
+            <br /><span class="muted"><em>Proceedings of the 46th IEEE/ACM International Conference on Software Engineering.</em></span>
+          </p>
 
-<pre><code>[permalinks]
-    post = &quot;/post/:year/:month/:day/:slug/&quot;
-    note = &quot;/note/:year/:month/:day/:slug/&quot;
-</code></pre>
+          <p><strong>ESEC/FSE'24</strong> &mdash; <a target="_blank" rel="noopener" href="https://dl.acm.org/doi/pdf/10.1145/3611643.3616323">Natural language to code: How far are we?</a><br />
+            Shangwen Wang, Mingyang Geng, Bo Lin, Zhensu Sun, Ming Wen, Yepang Liu, Li Li, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>, Xiaoguang Mao.
+            <br /><span class="muted"><em>Proceedings of the ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE).</em></span>
+          </p>
 
-<p>You can define the menu through <code>menu.main</code>, e.g.,</p>
+          <p><strong>TOSEM</strong> &mdash; <a target="_blank" rel="noopener" href="https://dl.acm.org/doi/pdf/10.1145/3688834">Benchmarking and Categorizing the Performance of Neural Program Repair Systems for Java</a><br />
+            Wenkang Zhong, Chuanyi Li, Kui Liu, Jidong Ge, Bin Luo, <strong>Tegawend&eacute; F. Bissyand&eacute;</strong>, Vincent Ng.
+            <br /><span class="muted"><em>To appear in the ACM Transactions on Software Engineering and Methodology.</em></span>
+          </p>
+        </section>
 
-<pre><code>[[menu.main]]
-    name = &quot;Home&quot;
-    url = &quot;/&quot;
-    weight = 1
-[[menu.main]]
-    name = &quot;About&quot;
-    url = &quot;/about/&quot;
-    weight = 2
-[[menu.main]]
-    name = &quot;Categories&quot;
-    url = &quot;/categories/&quot;
-    weight = 3
-[[menu.main]]
-    name = &quot;Tags&quot;
-    url = &quot;/tags/&quot;
-    weight = 4
-[[menu.main]]
-    name = &quot;Subscribe&quot;
-    url = &quot;/index.xml&quot;
-</code></pre>
+        <section class="panel" style="margin-top: 16px;" id="service">
+          <h2 style="margin-top: 0;">Service</h2>
+          <ul>
+            <li>2025: ICSE Area Chair</li>
+            <li>2024: ICSE PC Member; ISSTA PC Member</li>
+            <li>2021: ICSE PC Member</li>
+            <li>2020: ASE PC Member; ICSME PC Member</li>
+            <li>2019: ASE PC Member; ISSTA PC Member; ICSME PC Member</li>
+            <li>2018: AFRICOMM Workshops Chair; ICSME PC Member; ASE Tool Track PC Member; ISSTA Artefact Evaluation Committee Member</li>
+            <li>2017: ICPC PC Member</li>
+            <li>2016: AFRICOMM PC Chair; AfriCHI PC Member</li>
+            <li>2015: COMPAS PC Member</li>
+          </ul>
+        </section>
 
-<p>Alternatively, you can add <code>menu: main</code> to the YAML metadata of any of your pages, so that these pages will appear in the menu.</p>
+        <section class="panel" style="margin-top: 16px;" id="industry">
+          <h2 style="margin-top: 0;">Industry Partnership Experience</h2>
+          <ul>
+            <li><strong>BGL BNP Paribas.</strong> (Since January 2019) Principal investigator of SnT-Industry project</li>
+            <li><strong>Luxembourg Stock Exchange.</strong> (Since January 2018) Technical co-leader of SnT-Industry project</li>
+            <li><strong>Paul Wurth.</strong> (January 2015 to 2018) Co-technical co-leader of SnT-Industry project</li>
+          </ul>
+        </section>
 
-<p>The page footer can be defined in <code>.Params.footer</code>, and the text is treated as Markdown, e.g.,</p>
+        <section class="panel" style="margin-top: 16px;" id="experience">
+          <h2 style="margin-top: 0;">Employment &amp; Internships History</h2>
+          <ul>
+            <li><strong>Singapore Management University (Singapore).</strong> (04-07/2012) Research Assistant / Visiting PhD with David Lo</li>
+            <li><strong>LiP6 / Universit&eacute; Pierre et Marie Curie (France).</strong> (06-09/2010) Research Assistant / Visiting PhD with Julia Lawall &amp; Gilles Muller</li>
+            <li><strong>University of California at Santa Barbara (USA).</strong> (06-09/2008) Engineering intern in ECE with Sanjit K. Mitra</li>
+            <li><strong>Bordeaux Hospitals (France).</strong> (07-08/2007) Intern in the Information systems department</li>
+          </ul>
+        </section>
 
-<pre><code>[params]
-    footer = &quot;&amp;copy; [Yihui Xie](https://yihui.name) 2017&quot;
-</code></pre>
+        <section class="panel" style="margin-top: 16px;" id="education">
+          <h2 style="margin-top: 0;">Education</h2>
+          <ul>
+            <li>PhD (March 2013) and MSc (September 2009) from University of Bordeaux, supervised by <a href="http://www.reveillere.fr/">Prof. Laurent R&eacute;veill&egrave;re</a> in close collaboration with <a href="https://pages.lip6.fr/Julia.Lawall/">Dr. Julia Lawall</a></li>
+            <li>Telecom Software Engineer (June 2009) from ENSEIRB (now part of Institut National Polytechnique de Bordeaux, France)</li>
+            <li>Preparatory school Ibn Taymia (Marrakech, Morroco) for Entrance in french "Grandes Ecoles" (2004-2006)</li>
+            <li>Boarding school until High School Diploma (2004) in Catholic Seminaries of Burkina Faso: Baskour&eacute; (1996-2001) &amp; Pabr&eacute; (2001-2004)</li>
+          </ul>
+        </section>
+      </main>
 
-<h1 id="custom-layouts">Custom layouts</h1>
-
-<p>There are two layout files under <code>layouts/partials/</code> that you may want to override: <code>head_custom.html</code> and <code>foot_custom.html</code>. This is how you inject arbitrary HTML code to the head and foot areas. For example, this site has a file <code>layouts/partials/foot_custom.html</code> to support LaTeX math via MathJax and center images automatically:</p>
-
-<pre><code class="language-html">&lt;script src=&quot;//yihui.name/js/math-code.js&quot;&gt;&lt;/script&gt;
-&lt;script async src=&quot;//cdn.bootcss.com/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML&quot;&gt;
-&lt;/script&gt;
-
-&lt;script async src=&quot;//yihui.name/js/center-img.js&quot;&gt;&lt;/script&gt;
-</code></pre>
-
-<p>You can certainly enable highlight.js for syntax highlighting by yourself through <code>head_custom.html</code> and <code>foot_custom.html</code> if you want.</p>
-
-<p>If you do not like the default fonts (e.g., <code>Palatino</code>), you may provide your own <code>static/css/fonts.css</code> under the root directory of your website to override the <code>fonts.css</code> in the theme.</p>
-
-<h1 id="other-features">Other features</h1>
-
-<p>I could have added more features to this theme, but I decided not to, since I have no intention to make this theme feature-rich. However, I will teach you how. I have prepared several examples via pull requests at <a href="https://github.com/yihui/hugo-xmin/pulls">https://github.com/yihui/hugo-xmin/pulls</a>, so that you can see the implementations of these features when you check out the diffs in the pull requests. For example, you can:</p>
-
-<ul>
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/3">Enable Google Analytics</a></p></li>
-
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/4">Enable Disqus comments</a></p></li>
-
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/5">Enable highlight.js for syntax highlighting of code blocks</a></p></li>
-
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/2">Display categories and tags on a page</a></p></li>
-
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/7">Add a table of contents</a></p></li>
-
-<li><p><a href="https://github.com/yihui/hugo-xmin/pull/6">Add a link in the footer of each page to &ldquo;Edit this page&rdquo; on Github</a></p></li>
-</ul>
-
-<p>To fully understand these examples, you have to read <a href="https://bookdown.org/yihui/blogdown/templates.html">the section on Hugo templates</a> in the <strong>blogdown</strong> book.</p>
-
-<h1 id="design-philosophy">Design philosophy</h1>
-
-<p>Lastly, a few words about my design philosophy for this theme: I have been relying on existing frameworks like Bootstrap for years since I&rsquo;m not really a designer, and I was always scared by the complexity of CSS.</p>
-
-<p>When I started writing this theme, I asked myself, &ldquo;<em>What if I just write from scratch?</em>&rdquo; No Bootstrap. No Normalize.css. I don&rsquo;t care about IE (life could be so much easier without IE) or inconsistencies among browsers (for personal websites). As long as the theme looks okay in Chrome, Firefox, and Safari, I&rsquo;m done. Thanks to the simplicity of Markdown, you cannot really produce very complicated HTML, and I think styling the HTML output from Markdown is much simpler than general HTML documents. For example, I do not need to care much about form elements like textareas or buttons.</p>
-
-<p>After I finished this theme, I started to wonder why I&rsquo;d need <code>normalize.css</code> at all (it sounds like a religious belief). The default appearance of modern browsers actually looks pretty good in my eyes, after I tweak the typeface a little bit.</p>
-
-<p>Compared to inconsistencies across browsers, I care much more about these properties of HTML elements:</p>
-
-<ul>
-<li>Tables should always be centered, and striped tables are easier to read especially when they are wide. Tables should not have vertical borders.</li>
-<li>An image should be centered if it is the only child element of a paragraph.</li>
-<li>The <code>max-width</code> of images, videos, and iframes should be <code>100%</code>.</li>
-</ul>
-
-<p>I hope you can enjoy this theme. The source code is <a href="https://github.com/yihui/hugo-xmin">on Github</a>. Happy hacking!</p>
-
-</main>
-
-  <footer>
-  
-  
-  </footer>
+      <footer>
+        <hr />
+        &copy; <a href="https://bissyande.github.io">Tegawend&eacute; F. Bissyand&eacute;</a> 2019 |
+        <a href="https://scholar.google.fr/citations?user=t73Mqm8AAAAJ&hl=en">Google Scholar</a> |
+        <a href="https://trux-dtf.github.io">TruX Debugging Task Force</a>
+      </footer>
+    </div>
   </body>
 </html>
-

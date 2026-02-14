@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .l{stroke:#111;stroke-opacity:.06;stroke-width:1;fill:none}
+      .n{fill:#111;fill-opacity:.08}
+      .b{fill:#111;fill-opacity:.03}
+    </style>
+  </defs>
+
+  <!-- soft background nodes -->
+  <circle class="b" cx="120" cy="160" r="26"/>
+  <circle class="b" cx="380" cy="210" r="18"/>
+  <circle class="b" cx="620" cy="140" r="22"/>
+  <circle class="b" cx="940" cy="180" r="28"/>
+  <circle class="b" cx="1280" cy="140" r="20"/>
+  <circle class="b" cx="1480" cy="240" r="24"/>
+  <circle class="b" cx="260" cy="520" r="30"/>
+  <circle class="b" cx="560" cy="620" r="22"/>
+  <circle class="b" cx="860" cy="560" r="18"/>
+  <circle class="b" cx="1120" cy="640" r="26"/>
+  <circle class="b" cx="1420" cy="620" r="20"/>
+  <circle class="b" cx="980" cy="820" r="28"/>
+
+  <!-- connections -->
+  <path class="l" d="M120 160 L380 210 L620 140 L940 180 L1280 140 L1480 240"/>
+  <path class="l" d="M380 210 L260 520 L560 620 L860 560 L1120 640 L1420 620"/>
+  <path class="l" d="M620 140 L560 620"/>
+  <path class="l" d="M940 180 L860 560"/>
+  <path class="l" d="M1280 140 L1120 640"/>
+  <path class="l" d="M860 560 L980 820"/>
+  <path class="l" d="M560 620 L980 820"/>
+  <path class="l" d="M260 520 L120 160"/>
+  <path class="l" d="M1480 240 L1420 620 L980 820"/>
+
+  <!-- crisp nodes -->
+  <circle class="n" cx="120" cy="160" r="3"/>
+  <circle class="n" cx="380" cy="210" r="3"/>
+  <circle class="n" cx="620" cy="140" r="3"/>
+  <circle class="n" cx="940" cy="180" r="3"/>
+  <circle class="n" cx="1280" cy="140" r="3"/>
+  <circle class="n" cx="1480" cy="240" r="3"/>
+  <circle class="n" cx="260" cy="520" r="3"/>
+  <circle class="n" cx="560" cy="620" r="3"/>
+  <circle class="n" cx="860" cy="560" r="3"/>
+  <circle class="n" cx="1120" cy="640" r="3"/>
+  <circle class="n" cx="1420" cy="620" r="3"/>
+  <circle class="n" cx="980" cy="820" r="3"/>
+</svg>
