@@ -1,48 +1,89 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
   <defs>
     <style>
-      .l{stroke:#111;stroke-opacity:.06;stroke-width:1;fill:none}
-      .n{fill:#111;fill-opacity:.08}
-      .b{fill:#111;fill-opacity:.03}
+      .l{stroke:#111;stroke-opacity:.09;stroke-width:1;fill:none}
+      .n{fill:#111;fill-opacity:.16}
+      .b{fill:#111;fill-opacity:.04}
     </style>
   </defs>
 
-  <!-- soft background nodes -->
-  <circle class="b" cx="120" cy="160" r="26"/>
-  <circle class="b" cx="380" cy="210" r="18"/>
-  <circle class="b" cx="620" cy="140" r="22"/>
-  <circle class="b" cx="940" cy="180" r="28"/>
-  <circle class="b" cx="1280" cy="140" r="20"/>
-  <circle class="b" cx="1480" cy="240" r="24"/>
-  <circle class="b" cx="260" cy="520" r="30"/>
-  <circle class="b" cx="560" cy="620" r="22"/>
-  <circle class="b" cx="860" cy="560" r="18"/>
-  <circle class="b" cx="1120" cy="640" r="26"/>
-  <circle class="b" cx="1420" cy="620" r="20"/>
-  <circle class="b" cx="980" cy="820" r="28"/>
+  <!-- soft backdrop nodes (kept small so it doesn't look "blobby" on mobile) -->
+  <circle class="b" cx="140" cy="170" r="10"/>
+  <circle class="b" cx="420" cy="150" r="12"/>
+  <circle class="b" cx="760" cy="170" r="10"/>
+  <circle class="b" cx="1080" cy="140" r="12"/>
+  <circle class="b" cx="1380" cy="200" r="10"/>
+  <circle class="b" cx="260" cy="520" r="12"/>
+  <circle class="b" cx="610" cy="610" r="10"/>
+  <circle class="b" cx="980" cy="590" r="12"/>
+  <circle class="b" cx="1290" cy="660" r="10"/>
+  <circle class="b" cx="1040" cy="820" r="12"/>
 
-  <!-- connections -->
-  <path class="l" d="M120 160 L380 210 L620 140 L940 180 L1280 140 L1480 240"/>
-  <path class="l" d="M380 210 L260 520 L560 620 L860 560 L1120 640 L1420 620"/>
-  <path class="l" d="M620 140 L560 620"/>
-  <path class="l" d="M940 180 L860 560"/>
-  <path class="l" d="M1280 140 L1120 640"/>
-  <path class="l" d="M860 560 L980 820"/>
-  <path class="l" d="M560 620 L980 820"/>
-  <path class="l" d="M260 520 L120 160"/>
-  <path class="l" d="M1480 240 L1420 620 L980 820"/>
+  <!-- links (denser, light) -->
+  <path class="l" d="M120 120 L260 210 L420 150 L560 240 L760 170 L910 260 L1080 140 L1220 240 L1380 200"/>
+  <path class="l" d="M260 210 L180 360 L320 420 L260 520 L430 500 L610 610 L760 520 L980 590 L1120 520 L1290 660 L1440 560"/>
+  <path class="l" d="M560 240 L430 500"/>
+  <path class="l" d="M910 260 L760 520"/>
+  <path class="l" d="M1220 240 L1120 520"/>
+  <path class="l" d="M980 590 L1040 820"/>
+  <path class="l" d="M610 610 L760 520"/>
+  <path class="l" d="M320 420 L430 500"/>
+  <path class="l" d="M760 520 L940 420 L1120 520"/>
+  <path class="l" d="M1290 660 L1180 760 L1040 820"/>
+  <path class="l" d="M430 500 L520 740 L760 780 L1040 820"/>
+  <path class="l" d="M180 360 L120 120"/>
+  <path class="l" d="M1440 560 L1510 360 L1380 200"/>
 
-  <!-- crisp nodes -->
-  <circle class="n" cx="120" cy="160" r="3"/>
-  <circle class="n" cx="380" cy="210" r="3"/>
-  <circle class="n" cx="620" cy="140" r="3"/>
-  <circle class="n" cx="940" cy="180" r="3"/>
-  <circle class="n" cx="1280" cy="140" r="3"/>
-  <circle class="n" cx="1480" cy="240" r="3"/>
-  <circle class="n" cx="260" cy="520" r="3"/>
-  <circle class="n" cx="560" cy="620" r="3"/>
-  <circle class="n" cx="860" cy="560" r="3"/>
-  <circle class="n" cx="1120" cy="640" r="3"/>
-  <circle class="n" cx="1420" cy="620" r="3"/>
-  <circle class="n" cx="980" cy="820" r="3"/>
+  <!-- crisp nodes (more points) -->
+  <circle class="n" cx="120" cy="120" r="3.2"/>
+  <circle class="n" cx="260" cy="210" r="3.2"/>
+  <circle class="n" cx="420" cy="150" r="3.2"/>
+  <circle class="n" cx="560" cy="240" r="3.2"/>
+  <circle class="n" cx="760" cy="170" r="3.2"/>
+  <circle class="n" cx="910" cy="260" r="3.2"/>
+  <circle class="n" cx="1080" cy="140" r="3.2"/>
+  <circle class="n" cx="1220" cy="240" r="3.2"/>
+  <circle class="n" cx="1380" cy="200" r="3.2"/>
+  <circle class="n" cx="1510" cy="360" r="3.2"/>
+
+  <circle class="n" cx="180" cy="360" r="3.2"/>
+  <circle class="n" cx="320" cy="420" r="3.2"/>
+  <circle class="n" cx="260" cy="520" r="3.2"/>
+  <circle class="n" cx="430" cy="500" r="3.2"/>
+  <circle class="n" cx="610" cy="610" r="3.2"/>
+  <circle class="n" cx="760" cy="520" r="3.2"/>
+  <circle class="n" cx="940" cy="420" r="3.2"/>
+  <circle class="n" cx="980" cy="590" r="3.2"/>
+  <circle class="n" cx="1120" cy="520" r="3.2"/>
+  <circle class="n" cx="1290" cy="660" r="3.2"/>
+  <circle class="n" cx="1440" cy="560" r="3.2"/>
+
+  <circle class="n" cx="520" cy="740" r="3.2"/>
+  <circle class="n" cx="760" cy="780" r="3.2"/>
+  <circle class="n" cx="1180" cy="760" r="3.2"/>
+  <circle class="n" cx="1040" cy="820" r="3.2"/>
+
+  <!-- extra small scatter points for density -->
+  <circle class="n" cx="70" cy="260" r="2.2"/>
+  <circle class="n" cx="520" cy="110" r="2.2"/>
+  <circle class="n" cx="680" cy="320" r="2.2"/>
+  <circle class="n" cx="860" cy="90" r="2.2"/>
+  <circle class="n" cx="1120" cy="330" r="2.2"/>
+  <circle class="n" cx="1330" cy="430" r="2.2"/>
+  <circle class="n" cx="1500" cy="700" r="2.2"/>
+  <circle class="n" cx="230" cy="780" r="2.2"/>
+  <circle class="n" cx="360" cy="650" r="2.2"/>
+  <circle class="n" cx="900" cy="720" r="2.2"/>
+
+  <!-- extra scatter points for even more density -->
+  <circle class="n" cx="160" cy="80" r="2.2"/>
+  <circle class="n" cx="340" cy="120" r="2.2"/>
+  <circle class="n" cx="600" cy="300" r="2.2"/>
+  <circle class="n" cx="820" cy="360" r="2.2"/>
+  <circle class="n" cx="980" cy="110" r="2.2"/>
+  <circle class="n" cx="1240" cy="320" r="2.2"/>
+  <circle class="n" cx="1460" cy="420" r="2.2"/>
+  <circle class="n" cx="90" cy="540" r="2.2"/>
+  <circle class="n" cx="680" cy="860" r="2.2"/>
+  <circle class="n" cx="1320" cy="860" r="2.2"/>
 </svg>

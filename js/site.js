@@ -58,8 +58,10 @@
     }
 
     function makeParticles() {
-      var count = Math.max(44, Math.min(78, Math.round((w * h) / 18000)));
-      var speed = 0.28;
+      // Denser field to match the reference vibe.
+      // Keep a safe clamp since we draw O(n^2) links.
+      var count = Math.max(90, Math.min(160, Math.round((w * h) / 9000)));
+      var speed = 0.18;
       particles = [];
       for (var i = 0; i < count; i++) {
         particles.push({
@@ -67,7 +69,7 @@
           y: rand(0, h),
           vx: rand(-speed, speed),
           vy: rand(-speed, speed),
-          r: rand(1.2, 2.3)
+          r: rand(2.0, 3.8)
         });
       }
     }
@@ -99,9 +101,9 @@
     function draw() {
       ctx.clearRect(0, 0, w, h);
 
-      var maxDist = 180;
-      var baseLineAlpha = 0.18;
-      var baseNodeAlpha = 0.22;
+      var maxDist = 240;
+      var baseLineAlpha = 0.26;
+      var baseNodeAlpha = 0.38;
       var mx = mouse.x;
       var my = mouse.y;
 
@@ -125,11 +127,11 @@
             var dby = b.y - my;
             var da = Math.sqrt(dax * dax + day * day);
             var db = Math.sqrt(dbx * dbx + dby * dby);
-            if (da < 220 || db < 220) alpha += 0.08 * t;
+            if (da < 260 || db < 260) alpha += 0.10 * t;
           }
 
           ctx.strokeStyle = "rgba(17, 17, 17, " + alpha.toFixed(4) + ")";
-          ctx.lineWidth = 1;
+          ctx.lineWidth = 1.1;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
           ctx.lineTo(b.x, b.y);
